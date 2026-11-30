@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "xenoworld:block/lumen_vine_plant_3"
+  }
+}

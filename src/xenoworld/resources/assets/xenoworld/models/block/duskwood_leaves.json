@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/leaves",
+  "textures": {
+    "all": "xenoworld:block/duskwood_leaves"
+  }
+}

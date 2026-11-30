@@ -1,0 +1,12 @@
+{
+  "type": "xenoworld:dream_tree",
+  "config": {
+    "sizes": [
+      0,
+      1,
+      1,
+      5
+    ],
+    "palette": "crystal"
+  }
+}

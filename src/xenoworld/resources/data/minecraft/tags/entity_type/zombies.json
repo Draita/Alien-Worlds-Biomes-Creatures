@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "xenoworld:zombie",
+    "xenoworld:husk",
+    "xenoworld:drowned"
+  ]
+}

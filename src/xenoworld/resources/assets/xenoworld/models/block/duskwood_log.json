@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "xenoworld:block/duskwood_log_top",
+    "side": "xenoworld:block/duskwood_log"
+  }
+}

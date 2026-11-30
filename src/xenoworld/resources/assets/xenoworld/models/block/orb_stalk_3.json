@@ -1,0 +1,282 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "stalk": "xenoworld:block/orb_stalk_3",
+    "orb": "xenoworld:block/orb_stalk_orb_3",
+    "particle": "xenoworld:block/orb_stalk_orb_3"
+  },
+  "elements": [
+    {
+      "from": [
+        7.5,
+        0,
+        7.5
+      ],
+      "to": [
+        8.5,
+        12,
+        8.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7,
+            0,
+            8,
+            12
+          ],
+          "texture": "#stalk"
+        },
+        "south": {
+          "uv": [
+            7,
+            0,
+            8,
+            12
+          ],
+          "texture": "#stalk"
+        },
+        "east": {
+          "uv": [
+            7,
+            0,
+            8,
+            12
+          ],
+          "texture": "#stalk"
+        },
+        "west": {
+          "uv": [
+            7,
+            0,
+            8,
+            12
+          ],
+          "texture": "#stalk"
+        },
+        "up": {
+          "uv": [
+            7,
+            0,
+            8,
+            12
+          ],
+          "texture": "#stalk"
+        },
+        "down": {
+          "uv": [
+            7,
+            0,
+            8,
+            12
+          ],
+          "texture": "#stalk"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        12,
+        6.5
+      ],
+      "to": [
+        9.5,
+        15,
+        9.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            6,
+            9,
+            9
+          ],
+          "texture": "#orb"
+        },
+        "south": {
+          "uv": [
+            6,
+            6,
+            9,
+            9
+          ],
+          "texture": "#orb"
+        },
+        "east": {
+          "uv": [
+            6,
+            6,
+            9,
+            9
+          ],
+          "texture": "#orb"
+        },
+        "west": {
+          "uv": [
+            6,
+            6,
+            9,
+            9
+          ],
+          "texture": "#orb"
+        },
+        "up": {
+          "uv": [
+            6,
+            6,
+            9,
+            9
+          ],
+          "texture": "#orb"
+        },
+        "down": {
+          "uv": [
+            6,
+            6,
+            9,
+            9
+          ],
+          "texture": "#orb"
+        }
+      }
+    },
+    {
+      "from": [
+        4.5,
+        9,
+        8.5
+      ],
+      "to": [
+        7.5,
+        12,
+        11.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            6,
+            9,
+            9
+          ],
+          "texture": "#orb"
+        },
+        "south": {
+          "uv": [
+            6,
+            6,
+            9,
+            9
+          ],
+          "texture": "#orb"
+        },
+        "east": {
+          "uv": [
+            6,
+            6,
+            9,
+            9
+          ],
+          "texture": "#orb"
+        },
+        "west": {
+          "uv": [
+            6,
+            6,
+            9,
+            9
+          ],
+          "texture": "#orb"
+        },
+        "up": {
+          "uv": [
+            6,
+            6,
+            9,
+            9
+          ],
+          "texture": "#orb"
+        },
+        "down": {
+          "uv": [
+            6,
+            6,
+            9,
+            9
+          ],
+          "texture": "#orb"
+        }
+      }
+    },
+    {
+      "from": [
+        9,
+        8,
+        4.5
+      ],
+      "to": [
+        12,
+        11,
+        7.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            6,
+            9,
+            9
+          ],
+          "texture": "#orb"
+        },
+        "south": {
+          "uv": [
+            6,
+            6,
+            9,
+            9
+          ],
+          "texture": "#orb"
+        },
+        "east": {
+          "uv": [
+            6,
+            6,
+            9,
+            9
+          ],
+          "texture": "#orb"
+        },
+        "west": {
+          "uv": [
+            6,
+            6,
+            9,
+            9
+          ],
+          "texture": "#orb"
+        },
+        "up": {
+          "uv": [
+            6,
+            6,
+            9,
+            9
+          ],
+          "texture": "#orb"
+        },
+        "down": {
+          "uv": [
+            6,
+            6,
+            9,
+            9
+          ],
+          "texture": "#orb"
+        }
+      }
+    }
+  ]
+}

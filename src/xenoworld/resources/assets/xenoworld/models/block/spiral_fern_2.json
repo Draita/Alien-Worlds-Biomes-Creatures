@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/tinted_cross",
+  "textures": {
+    "cross": "xenoworld:block/spiral_fern_2"
+  }
+}

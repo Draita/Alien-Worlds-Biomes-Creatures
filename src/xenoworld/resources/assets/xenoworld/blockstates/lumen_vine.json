@@ -1,0 +1,54 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "xenoworld:block/lumen_vine",
+        "y": 0
+      },
+      {
+        "model": "xenoworld:block/lumen_vine",
+        "y": 90
+      },
+      {
+        "model": "xenoworld:block/lumen_vine",
+        "y": 180
+      },
+      {
+        "model": "xenoworld:block/lumen_vine",
+        "y": 270
+      },
+      {
+        "model": "xenoworld:block/lumen_vine_2",
+        "y": 0
+      },
+      {
+        "model": "xenoworld:block/lumen_vine_2",
+        "y": 90
+      },
+      {
+        "model": "xenoworld:block/lumen_vine_2",
+        "y": 180
+      },
+      {
+        "model": "xenoworld:block/lumen_vine_2",
+        "y": 270
+      },
+      {
+        "model": "xenoworld:block/lumen_vine_3",
+        "y": 0
+      },
+      {
+        "model": "xenoworld:block/lumen_vine_3",
+        "y": 90
+      },
+      {
+        "model": "xenoworld:block/lumen_vine_3",
+        "y": 180
+      },
+      {
+        "model": "xenoworld:block/lumen_vine_3",
+        "y": 270
+      }
+    ]
+  }
+}

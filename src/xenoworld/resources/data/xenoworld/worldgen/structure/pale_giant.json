@@ -1,0 +1,9 @@
+{
+  "type": "xenoworld:giant_tree",
+  "biomes": "#xenoworld:has_pale_giant",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "size": 3,
+  "palette": "pale"
+}

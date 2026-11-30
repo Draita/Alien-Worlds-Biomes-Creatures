@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "xenoworld:block/chime_cluster"
+    },
+    "facing=down": {
+      "model": "xenoworld:block/chime_cluster",
+      "x": 180
+    },
+    "facing=north": {
+      "model": "xenoworld:block/chime_cluster",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "xenoworld:block/chime_cluster",
+      "x": 90,
+      "y": 180
+    },
+    "facing=east": {
+      "model": "xenoworld:block/chime_cluster",
+      "x": 90,
+      "y": 90
+    },
+    "facing=west": {
+      "model": "xenoworld:block/chime_cluster",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "xenoworld:block/lantern_bloom_2"
+  }
+}

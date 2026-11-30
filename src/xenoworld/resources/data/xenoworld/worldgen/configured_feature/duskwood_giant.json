@@ -1,0 +1,12 @@
+{
+  "type": "xenoworld:dream_tree",
+  "config": {
+    "sizes": [
+      0,
+      2,
+      7,
+      2
+    ],
+    "palette": "weald"
+  }
+}

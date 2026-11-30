@@ -1,0 +1,54 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "xenoworld:block/glowroot",
+        "y": 0
+      },
+      {
+        "model": "xenoworld:block/glowroot",
+        "y": 90
+      },
+      {
+        "model": "xenoworld:block/glowroot",
+        "y": 180
+      },
+      {
+        "model": "xenoworld:block/glowroot",
+        "y": 270
+      },
+      {
+        "model": "xenoworld:block/glowroot_2",
+        "y": 0
+      },
+      {
+        "model": "xenoworld:block/glowroot_2",
+        "y": 90
+      },
+      {
+        "model": "xenoworld:block/glowroot_2",
+        "y": 180
+      },
+      {
+        "model": "xenoworld:block/glowroot_2",
+        "y": 270
+      },
+      {
+        "model": "xenoworld:block/glowroot_3",
+        "y": 0
+      },
+      {
+        "model": "xenoworld:block/glowroot_3",
+        "y": 90
+      },
+      {
+        "model": "xenoworld:block/glowroot_3",
+        "y": 180
+      },
+      {
+        "model": "xenoworld:block/glowroot_3",
+        "y": 270
+      }
+    ]
+  }
+}

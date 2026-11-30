@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "xenoworld:duskwood_leaves",
+    "xenoworld:bloom_leaves",
+    "xenoworld:crystal_leaves",
+    "xenoworld:prism_leaves",
+    "xenoworld:bulb_leaves"
+  ]
+}

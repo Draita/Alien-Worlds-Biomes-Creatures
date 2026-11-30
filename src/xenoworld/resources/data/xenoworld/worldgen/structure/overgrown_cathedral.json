@@ -1,0 +1,8 @@
+{
+  "type": "xenoworld:cathedral",
+  "biomes": "#xenoworld:has_overgrown_cathedral",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "palette": "overgrown"
+}

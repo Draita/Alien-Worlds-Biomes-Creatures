@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "xenoworld",
+  "version": "0.1.0",
+  "name": "Alien Worlds: Biomes & Creatures",
+  "description": "Alien biomes, creatures, mist and sounds: glow forests, crystal spires, mirror lakes and re-skinned cathedrals.",
+  "license": "GPL-3.0-only",
+  "contact": {
+    "sources": "https://github.com/Draita/Alien-Worlds-Biomes-Creatures"
+  },
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "xenoworld.Xeno"
+    ],
+    "client": [
+      "xenoworld.client.XenoClient"
+    ]
+  },
+  "depends": {
+    "minecraft": "1.21.1",
+    "fabric-api": "*",
+    "dreamworld_preview": "*"
+  },
+  "mixins": [
+    "xenoworld.mixins.json"
+  ]
+}
