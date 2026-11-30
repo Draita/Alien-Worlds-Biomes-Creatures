@@ -73,8 +73,16 @@ public final class XenoFog {
     public static void apply(Camera cam, FogRenderer.FogMode mode, float far, float pt) {
         var mc = Minecraft.getInstance();
         var lvl = mc.level;
-        if (mode != FogRenderer.FogMode.FOG_TERRAIN || lvl == null || mc.player == null || cam.getFluidInCamera() != FogType.NONE
+        if (lvl == null || mc.player == null || cam.getFluidInCamera() != FogType.NONE
                 || mc.player.hasEffect(MobEffects.BLINDNESS) || mc.player.hasEffect(MobEffects.DARKNESS)) return;
+        if (mode == FogRenderer.FogMode.FOG_SKY) { // fog the sky the same way, so whatever lies past the mist (incl. chunks
+            if (w < 0.01f) return;                 // Sodium culls beyond the fog end) melts into the mist colour, not the night sky
+            float ve = RenderSystem.getShaderFogEnd(), ne = Math.max(10f, Math.min(ve, e * far));
+            RenderSystem.setShaderFogStart(RenderSystem.getShaderFogStart() * (1 - w));
+            RenderSystem.setShaderFogEnd(ve + (ne - ve) * w);
+            return;
+        }
+        if (mode != FogRenderer.FogMode.FOG_TERRAIN) return;
         float[] f = lvl.getBiome(BlockPos.containing(cam.getPosition())).unwrapKey()
                 .filter(k -> k.location().getNamespace().equals("xenoworld")).map(k -> FOG.get(k.location().getPath())).orElse(null);
         float night = Math.min(1, lvl.getStarBrightness(pt) * 2), t = (lvl.getGameTime() + pt) / 900f;
